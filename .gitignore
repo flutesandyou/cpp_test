@@ -1,0 +1,13 @@
+# Build artifacts
+build/
+*.lib
+*.exe
+*.obj
+*.pdb
+
+# IDE
+.vs/
+.vscode/
+*.user
+*.suo
+*.sln
